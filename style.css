@@ -1,0 +1,592 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav{
+    height: 72px;
+    width: 100%;
+    border: 2px solid white;
+    background-color:white;
+    display:flex ;
+    align-items: center;
+    justify-content:space-evenly;
+}
+
+
+.navbar-1{
+    height: 27px;
+    width: 129px;
+    background-image: url(zomato-logo.avif);
+    background-size: 100% 100%;
+    margin-left: 60px;
+}
+
+.navbar-2{
+    height: 54px;
+    width: 704px;
+    border: 0px solid grey;
+    box-shadow: 1px 1px 2px 1px rgb(210, 209, 209);
+    border-radius: 10px;
+    display:flex ;
+    justify-content:center;
+    align-items: center;
+    margin-left: -110px
+}
+
+.search-1 i{
+    height: 20px;
+    width: 20px;
+    font-size:20px;
+    color: rgb(217, 99, 99);
+}
+
+.search-2 input{
+    height: 50px;
+    width: 200px;
+    margin-left: 10px;
+    font-size:15px;
+    border: none;
+    outline: none;
+}
+
+.loca-1{
+    display: flex;
+    align-items:center;
+    justify-content: left;
+    margin-left:-30 px;
+}
+
+.search-4 i{
+    font-size: 18px;
+    color:grey;
+    margin-left: 10px;
+}
+
+.search-5 input{
+    height: 50px;
+    width: 350px;
+    font-size: 15px;
+    border:none;
+    margin-left: 10px;
+}
+
+.navbar-3 p{    
+    color: #696969;
+    font-size: 18px;
+    font-family:Helvetica, sans-serif;
+    width: 67px;
+    margin-left: -50px;
+}
+
+.navbar-4 p{
+    color: #696969;
+    font-size: 18px;
+    font-family:Helvetica, sans-serif;
+    width: 67px;
+    margin-left: -100px;
+}
+
+.secondary-nav{
+    height: 88px;
+    width: 1100px;
+    display: flex;
+    align-items: center;
+    justify-content:flex-start;
+    flex-direction:row;
+    margin-left: 180px;
+}
+
+.dinning img{
+    height: 40px;
+    width: 40px;
+    margin-left: 10px;
+}
+
+.dinning p{
+    font-size: 20px;
+    font-family:Arial, Helvetica, sans-serif;
+    color: #ef4f5f;
+    margin-left: 10px;
+    margin-right: 50px;
+}
+
+.dinning, .drink{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.drink img{
+    height: 40px;
+    width: 40px;
+    margin-left: 10px;
+}
+
+.drink p{
+    font-size: 20px;
+    font-family:Arial, Helvetica, sans-serif;
+    color: #696969;
+    margin-left: 10px;
+    margin-right: 50px;
+}
+
+.famous{
+    height: 447px;
+    width: 100%;
+    background-color: #f8f8f8;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    flex-direction: column;
+}
+
+.collect h1{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight:normal;
+    margin-left: -580px;
+}
+
+.para{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top:15px;
+    margin-left: 40px;
+}
+
+.para p{
+    font-size: 18px;
+    font-family:sans-serif;
+    font-weight:lighter;
+}
+
+.attri a{
+    color: #ef4f5f;
+    font-size: 16px;
+    font-family: sans-serif;
+}
+
+.attri i{
+    font-size:10px;
+}
+
+.para a{
+    font-size: 16px;
+    font-family:sans-serif;
+}
+
+.paragraph{
+    margin-left: -100px;
+    margin-right: 150px;
+}
+
+.famous-place{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    flex-direction:row;
+    margin-left: 10px;
+}
+
+.famous-1 img{
+    height: 310px;
+    width: 270px;
+    margin-left:20px;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+
+.famous-1 p{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+}
+
+.place{
+    font-size: 14px;
+    font-family:Arial, Helvetica, sans-serif;
+    color: #ffffff ;
+    font-weight: bold;
+}
+
+.place i{
+    font-size:10px;
+}
+
+.topic{
+    margin-top:-50px;
+    margin-left: 40px;
+}
+
+.option-1, .option-0, .option-2{
+    height: 36px;
+    width: 75px;
+    border: 0.1px solid #9c9c9c;
+    color: #9c9c9c;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+
+.options{
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    flex-direction: row;
+    margin-left: -400px;
+}
+
+.option-0{
+    height: 36px;
+    width: 80px;
+    border: 0.1px solid #9c9c9c;
+    color: #9c9c9c;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.option-2{
+    height: 36px;
+    width: 110px;
+    border: 0.1px solid #9c9c9c;
+    color: #9c9c9c;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.adv{
+    height: 251px;
+    width: 1100px;
+    background-image: url(advertisement.avif);
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left:180px;
+    margin-top: 40px;
+}
+
+.heading h1{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    margin-top: 20px;
+    margin-left:180px;
+}
+
+.card{
+    height: 350px;
+    width: 322px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    margin-left: 20px;
+}
+
+.card-info-1 img{
+    height: 248px;
+    width: 300px;
+    border-radius: 5px;
+}
+
+.card-info-2{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.hotel-name h3{
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    margin-left: -10px;
+}
+
+.rating{
+    height: 20px;
+    width: 40px;
+    border-radius: 5px;
+    background-color: green;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    margin-left: 70px;
+}
+
+.rating i{
+    font-size:10px;
+}
+
+.card-info-3{
+    display:flex ;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.Food, .price p{
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #696969;
+}
+
+.price{
+    margin-left: 40px;
+}
+
+.card-info-4{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.near-me p{
+   font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #9c9c9c; 
+}
+
+.distance p{
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    color:#363636;
+    font-weight: bolder;
+    margin-left: 85px;
+}
+
+.hotels{
+    height: 350px;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: row;
+    margin-left: 100px;
+}
+
+.locality-1 p{
+    font-size: 36px;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-left: 100px;
+}
+
+.locality{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction:column;
+}
+
+.locality-2{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction:row;
+    margin-left: -90px;
+}
+
+.area-0{
+    height: 78px;
+    width: 328px;
+   border: 0px solid grey;
+    box-shadow: 1px 1px 5px 0px rgb(210, 209, 209);
+    border-radius: 5px;
+    margin-left: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: row;
+}
+
+.places{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+
+.places-1 p{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color:#1c1c1c;
+    margin-top: 5px;
+    margin-left: -60px;
+}
+
+.places-2 p{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #363636;
+    font-weight: lighter;
+    margin-top: 10px;
+    margin-left: -100px;
+}
+
+
+.diretions i{
+    font-size: 15px;
+    margin-right: -90px;
+    margin-left: 50px;
+}
+
+.capri{
+    display:flex ;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.nearly p{
+    font-size: 30px;
+    font-weight:400;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: -510px;
+}
+
+.opt-1{
+    height: 66px;
+    width: 1014px;
+    border: 0.5px solid rgb(184, 183, 183);
+    border-radius:5px ;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+.opt-1 p{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter;
+    margin-left: -330px;
+}
+
+.opt-1 i{
+    margin-left: 300px;
+    margin-right: -330px;
+}
+
+.bottom{
+    height: 500px;
+    width: 1016px;
+}
+
+.bottom-1{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.icon img{
+    height: 28px;
+    width: 132px;
+    background-size: 100% 100%;
+}
+
+.flag{
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.india{
+    height: 37px;
+    width: 109px;
+    border: 0.1px solid grey;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.india img{
+    height: 14px;
+    width: 22px;
+}
+
+.india p{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.india i{
+    font-size: 10px;
+}
+
+.globe i{
+    font-size: 20px;
+}
+
+.bottom-2{
+    height:350px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left:30px;
+    }
+
+li{
+    list-style: none;
+}
+
+.bottom-2 ul{
+    font-size: 16px;
+    font-weight: lighter;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 40px;
+}
+
+.bottom-2 li{
+    font-size: 16px;
+    font-family:Arial, Helvetica, sans-serif;
+    color: #696969;
+    line-height: 25px;
+}
+
+.refer-5 img{
+    height: 40px;
+    width: 137px;
+}
+
+.refer-5{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+
+.bottom-3 p{
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #4f4f4f;
+}
+
+.watermark {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-30deg);
+  font-size: 60px;
+  color: rgba(0, 0, 0, 0.08); /* Light transparency */
+  z-index: 9999;
+  pointer-events: none; /* Important: doesn't block clicking */
+  user-select: none; 
+}
